@@ -1,9 +1,22 @@
 ---
-title: "My Website"
+
 ---
 
-Hello, Website!
+::: columns
+::: {.column width="30%" style="text-align: center;"}
 
-For more information about simple R Markdown websites, please read the documentation at https://bookdown.org/yihui/rmarkdown/rmarkdown-site.html.
+```{r, echo=FALSE, fig.align='center', out.width='80%'}
+knitr::include_graphics("images/Headshot.jpeg")
+```
 
-Please also note that simple R Markdown sites are _not_ based on **blogdown**. They are probably good for websites with only a few Rmd documents. For larger-scale and more sophisticated websites (such as blogs), you may want to use **blogdown** instead: https://github.com/rstudio/blogdown.
+### Annie Nicholas
+
+:::
+
+::: {.column width="65%" style="text-align: left;"}
+
+I'm a second-year MSPH student in the epidemiology department at Emory University, specializing in infectious disease epidemiology and data science. My research interests include HIV, vaccine-preventable diseases, and mathematical modelling. See my [Google Scholar](https://scholar.google.com/citations?hl=en&user=Qe6jAT4AAAAJ) for publications. 
+
+Prior to starting graduate school, I spent four years working as an analytical chemist in the pharmaceutical industry. I worked on small molecule drugs, predominantly for HIV and Hepatitis.
+
+:::

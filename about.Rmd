@@ -1,5 +1,5 @@
 ---
-title: "About This Website"
+title: "About Me"
 ---
 
-More about this website.
+I'm a second year MSPH student in the epidemiology department at Emory University, specializing in infectious disease epidemiology and data science.

@@ -6,4 +6,20 @@ navbar:
       href: index.html
     - text: "About"
       href: about.html
-      output_dir: docs
+    - text: "Projects"
+      href: projects.html
+    - text: "ORCID"
+      href: https://orcid.org/0009-0007-3642-7697
+    - text: "CV"
+      href: files/Nicholas_CV_Mar2026.docx
+  right:
+    - text: "Github"
+      href: https://github.com/annie-nicholas
+output_dir: docs
+output: 
+  html_document:
+    theme: sandstone
+    css: style.css
+    includes:
+      in_header: header.html
+

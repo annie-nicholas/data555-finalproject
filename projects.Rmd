@@ -1,0 +1,31 @@
+---
+title: "Projects"
+---
+
+<div class="row">
+
+<div class="col-sm-6">
+<a href="https://annie-nicholas.github.io/DATA555-Final-Dashboard/" class="project-link">
+<div class="panel panel-default">
+<div class="panel-heading">
+<h3 class="panel-title">DATA 555 Dashboard</h3>
+</div>
+<div class="panel-body">
+<p>A dashboard I built with select figures from my thesis.</p>
+</div>
+</div>
+</a>
+</div>
+<div class="col-sm-6">
+<a href="https://github.com/annie-nicholas/data550-final-project" class="project-link">
+<div class="panel panel-default">
+<div class="panel-heading">
+<h3 class="panel-title">DATA 550 Final Project</h3>
+</div>
+<div class="panel-body">
+<p>A final project for a DATA class that involved building a reproducible workflow to analyze data and generate a report.</p>
+</div>
+</div>
+</a>
+</div>
+</div>

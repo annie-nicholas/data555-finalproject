@@ -16,6 +16,5 @@ knitr::include_graphics("images/Headshot.jpeg")
 ::: {.column width="65%" style="text-align: left;"}
 
 I'm a second-year MSPH student in the epidemiology department at Emory University, specializing in infectious disease epidemiology and data science. My research interests include HIV, vaccine-preventable diseases, and mathematical modelling. See my [Google Scholar](https://scholar.google.com/citations?hl=en&user=Qe6jAT4AAAAJ) for publications. 
-Prior to starting graduate school, I spent four years working as an analytical chemist in the pharmaceutical industry. I worked on small molecule drugs, predominantly for HIV and Hepatitis.
 
 :::

@@ -11,21 +11,22 @@ title: "Projects"
 <h3 class="panel-title">DATA 555 Dashboard</h3>
 </div>
 <div class="panel-body">
+<img src="images/dashboard.png" class="img-responsive project-thumb">
 <p>A dashboard I built with select figures from my thesis.</p>
 </div>
 </div>
 </a>
 </div>
 <div class="col-sm-6">
-<a href="https://github.com/annie-nicholas/data550-final-project" class="project-link">
+<a href="https://github.com/annie-nicholas/hiv-vaccine-model" class="project-link">
 <div class="panel panel-default">
 <div class="panel-heading">
-<h3 class="panel-title">DATA 550 Final Project</h3>
+<h3 class="panel-title">HIV Vaccine Mathematical Model</h3>
 </div>
 <div class="panel-body">
-<p>A final project for a DATA class that involved building a reproducible workflow to analyze data and generate a report.</p>
+<img src="images/hiv_model.png" class="img-responsive project-thumb">
+<p>A deterministic compartmental model I created to estimate the impact of an HIV vaccine on HIV incidence among MSM in Atlanta, GA.</p>
 </div>
 </div>
 </a>
-</div>
 </div>

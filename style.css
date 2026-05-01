@@ -15,3 +15,22 @@ a:hover {
   color: #1A5BB8;  /* pick your favorite color for links when mouse hovers */
   text-decoration: underline;
 }
+
+.navbar .fa,
+.navbar .fab,
+.navbar .fas {
+  font-size: 1.8em;
+}
+
+.row-centered {
+  display: flex;
+  justify-content: center;
+}
+
+a {
+  transition: color 0.2s ease;
+}
+
+body {
+  background-color: #fbfbfc;
+}

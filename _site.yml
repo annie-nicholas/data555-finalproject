@@ -1,6 +1,6 @@
 name: "my-website"
 navbar:
-  title: "My Website"
+  title: "Annie Nicholas"
   left:
     - text: "Home"
       href: index.html
@@ -8,11 +8,11 @@ navbar:
       href: about.html
     - text: "Projects"
       href: projects.html
-    - text: "ORCID"
-      href: https://orcid.org/0009-0007-3642-7697
     - text: "CV"
-      href: files/Nicholas_CV_Mar2026.docx
+      href: files/Nicholas_CV_Mar2026.pdf
   right:
+    - href: https://orcid.org/0009-0007-3642-7697
+      icon: fab fa-orcid
     - href: https://github.com/annie-nicholas
       icon: fa-github
 output_dir: docs

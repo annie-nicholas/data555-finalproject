@@ -2,4 +2,6 @@
 title: "About Me"
 ---
 
-I'm a second year MSPH student in the epidemiology department at Emory University, specializing in infectious disease epidemiology and data science.
+I graduated from The Ohio State University in 2020 with a degree in neuroscience and chemistry. After college, I worked as an analytical chemist in the pharmaceutical industry, using high performance liquid chromatography and ultraviolet-visible spectroscopy to test the stability of small molecule drug compounds. I spent my first three years working on HIV and Hepatitis drugs, and my last year was spent on antibiotics. 
+
+In 2024, I started graduate school at Emory University, where I've been working toward an MSPH in epidemiology. For the past two years, I've been working in the Crawford Lab, where we use implementation science frameworks to investigate the barriers and facilitators of integrating HIV preventative services into community pharmacies in the Southeast. Throughout the past year I've also been working on my thesis, titled "Evaluating the Reactogenicity-Immunogenicity Relationship Among Pandemic Influenza Vaccines" in which I conduct secondary analysis of data from 12 clinical trials. I used individual participant data meta-regression to model the relationship between reactogenicity (the reactions and adverse events that we experience after receiving a vaccine) and immunogenicity (the ability of a vaccine to provoke an immune response), while accounting for individual- and study-level characteristics. 
